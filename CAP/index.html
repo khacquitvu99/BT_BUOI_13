@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cap Internet</title>
+
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+    <div>
+        <table>
+            <tr>
+                <td>Ma KH:</td>
+                <td><input type="text" id="txt_makh" placeholder="Ma KH" disabled></td>
+            </tr>
+            <tr>
+                <td>Loai KH:</td>
+                <td>
+                    <select id="txt_loaikh">
+                        <option value="1">Khách hàng cá nhân</option>
+                        <option value="2">Khách hàng doanh nghiệp</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td>Số kết nối:</td>
+                <td><input type="number" id="txt_soketnoi" placeholder="So ket noi" disabled></td>
+            </tr>
+            <tr>
+                <td>Số kênh cao  cấp:</td>
+                <td><input type="number" id="txt_sokenhcaocap" placeholder="So kenh cao cap"></td>
+            </tr>
+            <tr>
+                <td style="text-align: center;">
+                    <button id="btn_tinh">Tinh Tiền</button>
+                </td>
+                <td style="text-align: center;">
+                    <button id="btn_nhaplai">Nhập Lại</button>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="2" style="text-align: center; color: red; font-size: 30px;">
+                    <p id="p_hienthi"></p>
+                </td>
+            </tr>
+        </table>
+    </div>
+    <script src="./js/main.js"></script>
+</body>
+
+</html>

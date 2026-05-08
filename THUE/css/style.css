@@ -1,0 +1,29 @@
+div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #bdbaba;
+}
+table{
+    font-size: 50px;
+    padding: 20px;
+    border-spacing: 20px;
+}
+input{
+    font-size: 30px;
+    width:100%;
+}
+button{
+    font-size: 30px;
+    padding: 20px;
+    border-radius: 10px;
+    border: none;
+}
+button:hover{
+    background-color: #ffffff;
+    cursor: pointer;
+}
+p{
+    font-size: 50px;
+    color: red;
+}
